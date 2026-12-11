@@ -32,6 +32,10 @@ Skrypt zapisze `qr/armeni.svg`, `qr/viannos.svg`, `qr/messara.svg`. Wydrukuj kod
 
 Dodaj wpis do `groves.js` (skopiuj istniejący), nadaj mu krótki `id`, potem zrób kod QR. Strona sama znajdzie gaj po adresie `?grove=id`.
 
+## Zdjęcie gaju
+
+Plik `grove.jpg` dodaj osobno: na GitHubie wybierz **Add file → Upload files** i wgraj zdjęcie z folderu. Bez zdjęcia strona pokaże zielone tło i nadal będzie działać.
+
 ## Uwaga
 
 Dane w `groves.js` są przykładowe. Przed drukiem podmień je na prawdziwe.
