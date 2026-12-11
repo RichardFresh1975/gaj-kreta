@@ -126,7 +126,7 @@
 
     var html =
       '<section class="hero">' +
-        '<img src="grove.jpg" alt="' + esc(g.name[lang]) + '">' +
+        '<img src="grove.jpg" alt="' + esc(g.name[lang]) + '" onerror="this.remove()">' +
         '<div class="hero-text">' +
           '<p class="kicker">' + esc(t.kicker) + '</p>' +
           '<h1>' + esc(g.name[lang]) + '</h1>' +
