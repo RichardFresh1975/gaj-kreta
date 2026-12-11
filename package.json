@@ -1,0 +1,13 @@
+{
+  "name": "gaj-kreta",
+  "version": "0.1.0",
+  "private": true,
+  "description": "QR page for Cretan olive producers: grove, harvest, taste and contact. Greek and English, no account.",
+  "scripts": {
+    "start": "python3 -m http.server 3000",
+    "qr": "node make-qr.mjs"
+  },
+  "devDependencies": {
+    "qrcode": "^1.5.4"
+  }
+}
